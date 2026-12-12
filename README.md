@@ -1,13 +1,15 @@
 <div align="center">
 
-<!-- MARVEL / STARK HUD ANIMATED HERO BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0C10,45:8B0000,100:E23636&height=200&section=header&text=RIYASHIKA%20NEDUNCHEZHIAN&fontSize=38&fontColor=F7B538&fontAlignY=38&desc=S.H.I.E.L.D.%20CLEARANCE%20LEVEL%2010%20%E2%9A%A1%20AI%20SYSTEMS%20%26%20BACKEND%20ARCHITECT&descAlignY=62&descSize=14&animation=fadeIn" alt="Marvel Stark HUD Hero Banner" />
+<!-- MARVEL / STARK HUD ANIMATED HEADER -->
+<a href="https://github.com/riyashikanedunchezhian-lgtm">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=1000&color=E23636&center=true&vCenter=true&width=520&height=45&lines=RIYASHIKA+NEDUNCHEZHIAN;STARK+LABS+%E2%9A%A1+AI+ARCHITECT" alt="Riyashika Nedunchezhian" />
+</a>
 
 <br/>
 
 <!-- J.A.R.V.I.S. ANIMATED TYPING TERMINAL -->
 <a href="https://github.com/riyashikanedunchezhian-lgtm">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=900&color=00D4FF&center=true&vCenter=true&width=720&lines=INITIALIZING+J.A.R.V.I.S.+INTERFACE...;FOUNDING+ENGINEER+%40+OBLIQ.IN;COMMUNITY+RESEARCHER+%40+COHERE+LABS;ANALYSIS+WORKING+GROUP+%40+NASA+OSDR;BUILD+FAST.+TEST+HARDER.+SHIP+PROVABLY+CORRECT." alt="J.A.R.V.I.S. Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=2800&pause=900&color=00D4FF&center=true&vCenter=true&width=520&height=35&lines=INITIALIZING+J.A.R.V.I.S.+HUD...;FOUNDING+ENGINEER+%40+OBLIQ.IN;RESEARCHER+%40+COHERE+LABS;WORKING+GROUP+%40+NASA+OSDR;BUILD+FAST.+TEST+HARDER." alt="J.A.R.V.I.S. Typing SVG" />
 </a>
 
 <br/>
@@ -27,37 +29,35 @@
 
 ---
 
-<!-- HERO DOSSIER HUD -->
-<div align="center">
-
+<!-- HERO DOSSIER HUD (2x2 MOBILE-FRIENDLY GRID) -->
 ### 🛡️ S.H.I.E.L.D. AGENT DOSSIER
 
 <table>
   <tr>
-    <td align="center" width="25%">
+    <td align="center" width="50%">
       <b>⚡ PRIMARY ROLE</b><br/>
       <sub>Founding Engineer</sub><br/>
       <code>OBLIQ.in</code>
     </td>
-    <td align="center" width="25%">
+    <td align="center" width="50%">
       <b>🔬 RESEARCH DIVISIONS</b><br/>
       <sub>Open Science & Eval</sub><br/>
       <code>Cohere Labs · NASA OSDR</code>
     </td>
-    <td align="center" width="25%">
+  </tr>
+  <tr>
+    <td align="center" width="50%">
       <b>🎓 ACADEMY RECORD</b><br/>
       <sub>B.E. CSE @ CIT</sub><br/>
       <code>CGPA: 9.17 / 10</code>
     </td>
-    <td align="center" width="25%">
+    <td align="center" width="50%">
       <b>🏆 GITHUB STATUS</b><br/>
       <sub>Pull Shark · 60★</sub><br/>
       <code>31+ Public Repos</code>
     </td>
   </tr>
 </table>
-
-</div>
 
 <br/>
 
@@ -81,9 +81,9 @@ class Riyashika(Avenger):
 
 <table>
   <tr>
-    <td width="100%">
+    <td>
       <h3>🔬 Mission 01 — Community Researcher @ Cohere Labs Open Science Community</h3>
-      <code>OCT 2026 – PRESENT</code> &nbsp;|&nbsp;
+      <code>OCT 2026 – PRESENT</code><br/><br/>
       <img src="https://img.shields.io/badge/LLM_EVALUATION-E23636?style=flat-square" alt="LLM Evaluation" />
       <img src="https://img.shields.io/badge/JURY_AGGREGATION-F7B538?style=flat-square" alt="Jury Aggregation" />
       <img src="https://img.shields.io/badge/BIAS_DETECTION-00D4FF?style=flat-square" alt="Bias Detection" />
@@ -92,9 +92,9 @@ class Riyashika(Avenger):
     </td>
   </tr>
   <tr>
-    <td width="100%">
+    <td>
       <h3>🛸 Mission 02 — Analysis Working Group Member @ NASA OSDR</h3>
-      <code>OCT 2026 – PRESENT</code> &nbsp;|&nbsp;
+      <code>OCT 2026 – PRESENT</code><br/><br/>
       <img src="https://img.shields.io/badge/OPEN_SCIENCE-0B3D91?style=flat-square" alt="Open Science" />
       <img src="https://img.shields.io/badge/REPRODUCIBLE_RESEARCH-00D4FF?style=flat-square" alt="Reproducible Research" />
       <img src="https://img.shields.io/badge/DATA_ANALYSIS-F7B538?style=flat-square" alt="Data Analysis" />
@@ -102,9 +102,9 @@ class Riyashika(Avenger):
     </td>
   </tr>
   <tr>
-    <td width="100%">
+    <td>
       <h3>⚙️ Mission 03 — Founding Engineer @ OBLIQ.in</h3>
-      <code>SEPT 2026 – PRESENT</code> &nbsp;|&nbsp;
+      <code>SEPT 2026 – PRESENT</code><br/><br/>
       <img src="https://img.shields.io/badge/FASTAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
       <img src="https://img.shields.io/badge/MULTI--TENANT-E23636?style=flat-square" alt="Multi-Tenant" />
       <img src="https://img.shields.io/badge/RBAC-F7B538?style=flat-square" alt="RBAC" />
@@ -226,17 +226,61 @@ class Riyashika(Avenger):
 
 ## 💎 THE INFINITY ARSENAL (TECH STACK)
 
-<div align="center">
-
-| Subsystem | Equipped Technologies |
-| :--- | :--- |
-| 🔴 **Reality · Languages** | [https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white] [https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white] [https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white] [https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black] [https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white] [https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white] [https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white] |
-| 🟡 **Mind · AI & LLM Core** | [https://img.shields.io/badge/Claude_API-191919?style=for-the-badge&logo=anthropic&logoColor=white] [https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white] [https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white] [https://img.shields.io/badge/LangGraph-E23636?style=for-the-badge] [https://img.shields.io/badge/ChromaDB-F7B538?style=for-the-badge] [https://img.shields.io/badge/RAG_&_Eval-00D4FF?style=for-the-badge] |
-| 🔵 **Space · Backend & Infra** | [https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white] [https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white] [https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white] [https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white] [https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white] [https://img.shields.io/badge/HMAC_&_RBAC-1B1F23?style=for-the-badge] |
-| 🟣 **Power · ML & Data** | [https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white] [https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white] [https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white] [https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white] [https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white] [https://img.shields.io/badge/Prophet-0081FB?style=for-the-badge] |
-| 🟢 **Time · Mobile** | [https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black] [https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white] [https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white] |
-
-</div>
+<table>
+  <tr>
+    <td width="28%"><b>🔴 Reality · Languages</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
+      <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+      <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>🟡 Mind · AI & LLM Core</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Claude_API-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude API" />
+      <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
+      <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+      <img src="https://img.shields.io/badge/LangGraph-E23636?style=for-the-badge" alt="LangGraph" />
+      <img src="https://img.shields.io/badge/ChromaDB-F7B538?style=for-the-badge" alt="ChromaDB" />
+      <img src="https://img.shields.io/badge/RAG_&_Eval-00D4FF?style=for-the-badge" alt="RAG and Eval" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>🔵 Space · Backend & Infra</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+      <img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white" alt="Celery" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+      <img src="https://img.shields.io/badge/HMAC_&_RBAC-1B1F23?style=for-the-badge" alt="HMAC and RBAC" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>🟣 Power · ML & Data</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+      <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+      <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+      <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+      <img src="https://img.shields.io/badge/Prophet-0081FB?style=for-the-badge" alt="Prophet" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>🟢 Time · Mobile</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Android" />
+      <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+      <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -259,12 +303,15 @@ class Riyashika(Avenger):
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=riyashikanedunchezhian-lgtm&show_icons=true&bg_color=0B0C10&title_color=F7B538&icon_color=E23636&text_color=E6EDF3&border_color=E23636&hide_border=false" alt="GitHub Stats" />
-<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=riyashikanedunchezhian-lgtm&background=0B0C10&ring=E23636&fire=F7B538&currStreakLabel=00D4FF&sideLabels=E6EDF3&currStreakNum=FFFFFF&sideNums=F7B538&dates=8B949E&border=E23636" alt="GitHub Streak" />
+<img src="https://github-readme-stats.vercel.app/api?username=riyashikanedunchezhian-lgtm&show_icons=true&bg_color=0B0C10&title_color=F7B538&icon_color=E23636&text_color=E6EDF3&border_color=E23636&hide_border=false" alt="GitHub Stats" />
 
 <br/><br/>
 
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=riyashikanedunchezhian-lgtm&layout=compact&bg_color=0B0C10&title_color=F7B538&text_color=E6EDF3&border_color=00D4FF" alt="Top Languages" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=riyashikanedunchezhian-lgtm&background=0B0C10&ring=E23636&fire=F7B538&currStreakLabel=00D4FF&sideLabels=E6EDF3&currStreakNum=FFFFFF&sideNums=F7B538&dates=8B949E&border=E23636" alt="GitHub Streak" />
+
+<br/><br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=riyashikanedunchezhian-lgtm&layout=compact&bg_color=0B0C10&title_color=F7B538&text_color=E6EDF3&border_color=00D4FF" alt="Top Languages" />
 
 <br/><br/>
 
@@ -273,7 +320,7 @@ class Riyashika(Avenger):
 
 <br/><br/>
 
-<!-- ANIMATED CONTRIBUTION SNAKE (USES YOUR EXISTING GITHUB ACTION OUTPUT) -->
+<!-- ANIMATED CONTRIBUTION SNAKE -->
 <img src="https://raw.githubusercontent.com/riyashikanedunchezhian-lgtm/riyashikanedunchezhian-lgtm/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
 
 </div>
@@ -283,5 +330,5 @@ class Riyashika(Avenger):
 <!-- MARVEL / STARK HUD ANIMATED FOOTER -->
 <div align="center">
   <p><b>📬 Reach out via <a href="mailto:riyashikanedunchezhian@gmail.com">riyashikanedunchezhian@gmail.com</a> or open an issue on any repository above.</b></p>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E23636,55:8B0000,100:0B0C10&height=120&section=footer&text=I%20AM%20IRON%20DEV%20%E2%9A%A1%20SHIPPING%20THE%20FUTURE&fontSize=18&fontColor=F7B538&fontAlignY=70&animation=fadeIn" alt="Marvel Stark HUD Footer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=3500&pause=1000&color=F7B538&center=true&vCenter=true&width=520&height=35&lines=I+AM+IRON+DEV+%E2%9A%A1+SHIPPING+THE+FUTURE" alt="Iron Dev Footer" />
 </div>
